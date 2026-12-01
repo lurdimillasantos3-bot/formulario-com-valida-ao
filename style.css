@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f3f3;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  min-height: 600px;
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.formulario {
+  flex: 1;
+  padding: 45px;
+}
+
+.formulario h1 {
+  font-size: 36px;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.formulario p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.campo {
+  margin-bottom: 22px;
+}
+
+.campo label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  background: white;
+  color: #222;
+}
+
+.campo input:focus,
+.campo select:focus {
+  outline: none;
+  border-color: #e76f35;
+}
+
+.erro {
+  display: block;
+  color: #c62828;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.termos {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 25px 0;
+  color: #555;
+}
+
+.termos input {
+  margin-top: 4px;
+}
+
+.termos label {
+  line-height: 1.5;
+}
+
+.botoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.botoes button {
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cancelar {
+  background: white;
+  color: #b54b28;
+  border: 1px solid #b54b28;
+}
+
+.enviar {
+  background: #c94420;
+  color: white;
+  border: 1px solid #c94420;
+}
+
+.ilustracao {
+  flex: 1;
+  background: #233b9b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.conteudo h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.conteudo p {
+  font-size: 22px;
+}
+
+.desenho {
+  font-size: 80px;
+  margin-top: 50px;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 15px;
+    align-items: flex-start;
+  }
+
+  .container {
+    flex-direction: column;
+    max-width: 500px;
+  }
+
+  .formulario {
+    padding: 25px;
+  }
+
+  .formulario h1 {
+    font-size: 30px;
+  }
+
+  .ilustracao {
+    min-height: 180px;
+  }
+
+  .desenho {
+    font-size: 50px;
+    margin-top: 20px;
+  }
+}
