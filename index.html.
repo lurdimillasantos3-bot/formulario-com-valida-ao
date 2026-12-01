@@ -1,0 +1,67 @@
+<div class="container">
+  <div class="formulario">
+    <h1>Faça sua inscrição</h1>
+    <p>Preencha os campos abaixo para se inscrever.</p>
+
+    <form id="formulario">
+      <div class="campo">
+        <label for="nome">Nome completo</label>
+        <input type="text" id="nome" placeholder="Digite seu nome completo">
+        <small class="erro" id="erroNome"></small>
+      </div>
+
+      <div class="campo">
+        <label for="nascimento">Data de nascimento</label>
+        <input type="text" id="nascimento" value="13/01/2005" placeholder="DD/MM/AAAA">
+      </div>
+
+      <div class="campo">
+        <label for="cpf">CPF</label>
+        <input type="text" id="cpf" placeholder="000.000.000-00">
+        <small class="erro" id="erroCPF"></small>
+      </div>
+
+      <div class="campo">
+        <label for="sexo">Sexo</label>
+        <select id="sexo">
+          <option value="">Selecione</option>
+          <option value="feminino">Feminino</option>
+          <option value="masculino">Masculino</option>
+          <option value="outro">Outro</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="email">E-mail</label>
+        <input type="text" id="email" placeholder="Digite seu e-mail">
+        <small class="erro" id="erroEmail"></small>
+      </div>
+
+      <div class="campo">
+        <label for="telefone">Telefone</label>
+        <input type="text" id="telefone" placeholder="(00) 00000-0000">
+        <small class="erro" id="erroTelefone"></small>
+      </div>
+
+      <div class="termos">
+        <input type="checkbox" id="termos">
+        <label for="termos">
+          Concordo com os Termos e Condições e a Política de Privacidade.
+        </label>
+      </div>
+
+      <div class="botoes">
+        <button type="reset" class="cancelar">Cancelar</button>
+        <button type="submit" class="enviar">Realizar inscrição</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="ilustracao">
+    <div class="conteudo">
+      <h2>Trilhas</h2>
+      <p>Inova Maranhão</p>
+      <div class="desenho">📚 💻 🎒</div>
+    </div>
+  </div>
+</div>
